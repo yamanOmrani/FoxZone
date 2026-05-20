@@ -1,0 +1,11 @@
+{
+  "name": "FoxZone - سجل التمارين",
+  "short_name": "FoxZone",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#7c6aff",
+  "orientation": "portrait",
+  "lang": "ar",
+  "dir": "rtl"
+}
